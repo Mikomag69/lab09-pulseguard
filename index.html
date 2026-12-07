@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PulseGuard — Educational before version</title>
-  
+  <title>PulseGuard — Simple Website Monitoring for Small Teams</title>
+  <meta name="description" content="Explore PulseGuard, a student startup concept for uptime monitoring, certificate reminders and clear incident alerts. Compare plans and request a demo.">
   <meta name="theme-color" content="#14243d">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://Mikomag69.github.io/lab09-pulseguard/">
@@ -41,11 +41,11 @@
           <div class="actions"><a class="button" href="#contact">Request a demo</a><a class="text-link" href="#pricing">Explore the plans</a></div>
           <p class="fine-print">Academic prototype. Screens and prices illustrate a proposed product.</p>
         </div>
-        <figure class="hero-visual"><img src="assets/dashboard.png"><figcaption>One overview. A clear next step. Sample data.</figcaption></figure>
+        <figure class="hero-visual"><img src="assets/dashboard.webp" width="1120" height="700" fetchpriority="high" alt="PulseGuard concept dashboard: two operational services and one certificate renewal reminder."><figcaption>One overview. A clear next step. Sample data.</figcaption></figure>
       </div>
     </section>
     <section id="features" class="section wrap">
-      <div class="section-intro"><p class="eyebrow">BUILT AROUND THE NEXT ACTION</p><h4>Know what needs your attention.</h4><p>The proposed product brings essential service checks into one understandable workflow.</p></div>
+      <div class="section-intro"><p class="eyebrow">BUILT AROUND THE NEXT ACTION</p><h2>Know what needs your attention.</h2><p>The proposed product brings essential service checks into one understandable workflow.</p></div>
       <div class="feature-grid">
         <article><span class="feature-icon" aria-hidden="true">01</span><h3>Watch availability</h3><p>Review website and API checks in a shared overview. A failed check becomes a task your team can investigate.</p></article>
         <article><span class="feature-icon" aria-hidden="true">02</span><h3>Remember renewals</h3><p>Keep certificate expiry visible alongside availability, so a renewal can be planned before it interrupts visitors.</p></article>
@@ -75,13 +75,13 @@
     <section id="contact" class="section wrap contact-grid">
       <div><p class="eyebrow">LET’S LOOK AT YOUR PROJECT</p><h2>Request a demo.</h2><p>Choose a plan and tell us which part of the concept you would like to explore.</p><p class="fine-print">Academic test form. Use a fictional project and test message.</p></div>
       <form id="contact-form" method="post" aria-describedby="privacy-note form-status">
-        <div class="form-row"><div><label for="name">Name <span>(optional)</span></label><input id="name" name="name" autocomplete="name" maxlength="80"></div><div><input id="email" name="email" type="email" autocomplete="email" required maxlength="160"></div></div>
+        <div class="form-row"><div><label for="name">Name <span>(optional)</span></label><input id="name" name="name" autocomplete="name" maxlength="80"></div><div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="demo@example.com" required maxlength="160"></div></div>
         <label for="plan">Plan</label><select id="plan" name="plan"><option>Starter</option><option selected>Team</option><option>Studio</option></select>
         <label for="message">Message</label><textarea id="message" name="message" rows="4" minlength="10" maxlength="1500" required placeholder="Test request for a fictional student project."></textarea>
         <div class="honeypot" aria-hidden="true"><label for="company-website">Leave this field empty</label><input id="company-website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
         <p id="privacy-note" class="fine-print">We use your email, selected plan and message, plus your name if supplied, only to answer this request. After activation, Formspree processes delivery. The proposed owner-managed deletion period is 30 days. <a href="privacy.html">Read the privacy notice</a>.</p>
         <label class="consent" for="consent"><input type="checkbox" id="consent" name="consent" value="agreed" required><span>I agree to the stated use of my test submission.</span></label>
-        <button class="button" type="submit">Send demo request</button>
+        <button class="button" type="submit" disabled>Send demo request</button>
         <p id="form-status" role="status" aria-live="polite"></p>
         <noscript><p>JavaScript is needed to connect this form to the configured delivery endpoint. No submission will be sent while JavaScript is disabled.</p></noscript>
       </form>
